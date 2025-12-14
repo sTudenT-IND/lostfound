@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Lost and Found</h1>
+        <p>Your place to report and find lost items</p>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Found Items -->
+        <div class="card">
+            <h2>Found Items</h2>
+            <ul id="foundItems">
+                <li>Black wallet found in the park on Nov 10, 2024</li>
+                <li>Blue backpack found in the library on Nov 8, 2024</li>
+                <li>Set of keys found near the coffee shop on Nov 5, 2024</li>
+            </ul>
+        </div>
+
+        <!-- Report Lost Item -->
+        <div class="card">
+            <h2>Report a Lost Item</h2>
+            <form id="lostForm">
+                <label>Your Name:</label>
+                <input type="text" id="name" required>
+
+                <label>Contact Information:</label>
+                <input type="text" id="contact" required>
+
+                <label>Description of Lost Item:</label>
+                <textarea id="description" rows="4" required></textarea>
+
+                <button type="submit">Submit Lost Item</button>
+            </form>
+        </div>
+
+        <!-- Contact Us -->
+        <div class="card">
+            <h2>Contact Us</h2>
+            <p>If you have found an item or need more help, please reach out to us:</p>
+            <p><strong>Email:</strong> priyaojha921@gmail.com</p>
+            <p><strong>Phone:</strong> 9899069027</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
